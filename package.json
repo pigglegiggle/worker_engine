@@ -1,0 +1,18 @@
+{
+  "name": "worker-engine",
+  "version": "1.0.0",
+  "description": "Simple asynchronous job queue and worker system using Node.js and Redis",
+  "main": "producer.js",
+  "type": "commonjs",
+  "scripts": {
+    "producer": "node producer.js",
+    "worker": "node worker.js",
+    "scheduler": "node scheduler.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "redis": "^4.7.0"
+  }
+}
